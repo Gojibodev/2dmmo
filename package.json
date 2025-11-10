@@ -1,0 +1,17 @@
+{
+  "name": "2d-mmo",
+  "version": "1.0.0",
+  "description": "A 2D tile-based MMO with chat and inventory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["mmo", "2d", "game", "websocket"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}

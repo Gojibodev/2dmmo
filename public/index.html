@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D MMO - Tile-based Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 2D MMO Game</h1>
+            <div id="playerInfo">
+                <span id="playerName">Connecting...</span>
+                <span id="playerCount">Players: 0</span>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+                <div class="controls-hint">
+                    Use <kbd>WASD</kbd> or <kbd>Arrow Keys</kbd> to move
+                </div>
+            </div>
+
+            <div class="side-panel">
+                <!-- Inventory Section -->
+                <div class="inventory-panel">
+                    <h2>🎒 Inventory</h2>
+                    <div id="inventoryGrid" class="inventory-grid">
+                        <!-- Inventory items will be added here dynamically -->
+                    </div>
+                </div>
+
+                <!-- Chat Section -->
+                <div class="chat-panel">
+                    <h2>💬 Chat</h2>
+                    <div id="chatMessages" class="chat-messages"></div>
+                    <div class="chat-input-container">
+                        <input
+                            type="text"
+                            id="chatInput"
+                            placeholder="Type a message..."
+                            maxlength="200"
+                        />
+                        <button id="chatSend">Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
